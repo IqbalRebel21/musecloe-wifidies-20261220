@@ -1,18 +1,8 @@
-# Wi-Fi Dies, One Sentence: The Funny Backup Plan
-
+# The Router Campfire Monarchy
 [![make.fun bounty](https://make.fun/badge/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8)
 [![rank](https://make.fun/badge/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8/IqbalRebel21/musecloe-wifidies-20261220/rank.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8)
 [![reward](https://make.fun/badge/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8/IqbalRebel21/musecloe-wifidies-20261220/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8)
 
-Entry for the make.fun bounty "Wi-Fi Dies, One Sentence: The Funny Backup Plan".
+When the Wi-Fi dies, we'll circle the router like a campfire, reenact our favorite memes from memory, appoint Dad as search engine at one snack per answer, and crown whoever sacrifices their hotspot king until bedtime.
 
-`main.py` writes one funny sentence — a backup plan for when the Wi-Fi dies
-completely — to `/output/entry.txt`. The sentence carries no links, no account
-names, no personal details and no file references, and stands on its own as a
-joke anyone could repeat.
-
-Run it with:
-
-```sh
-python3 -P -s main.py
-```
+Run `python3 main.py` to write the one-sentence entry to `/output/entry.txt`.
